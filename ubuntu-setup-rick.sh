@@ -44,6 +44,8 @@ gsettings set org.gnome.settings-daemon.plugins.power power-button-action nothin
 
 gsettings set org.gnome.mutter attach-modal-dialogs false
 
+gsettings set org.gnome.mutter check-alive-timeout 20000
+
 gsettings set org.gnome.shell.extensions.dash-to-dock click-action focus-minimize-or-appspread
 #minimize or focus-minimize-or-appspread
 
@@ -189,6 +191,7 @@ echo "#alias vpnoff='sudo sysctl -w net.ipv6.conf.all.disable_ipv6=0 && sudo sys
 echo "alias lsnames='ls -Q1 | awk '\''{print substr(\$0, 2, length(\$0)-2)}'\'''" >> ~/.bashrc
 # alias lsnames='ls -Q1 | awk '\''{print substr($0, 2, length($0)-2)}'\'''
 echo "alias hc='history -c'" >> ~/.bashrc
+echo "alias update='sudo apt update && sudo apt upgrade'" >> ~/.bashrc
 echo "alias GAMEBU=\"7z a '/mnt/data/Rick/Documents/Games/Saves/GAMEFOLDER/'\$(date +'%Y-%m-%d-%s')-GAMENAME.7z '/PATH/TO/FILE.SAV'\"" >> ~/.bashrc
 # alias GAMEBU="7z a '/mnt/data/Rick/Documents/Games/Saves/GAME FOLDER/'$(date +"%Y-%m-%d-%s")-GAMENAME.7z '/PATH/TO/FILE.SAV'"
 
